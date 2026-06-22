@@ -1,8 +1,21 @@
 # Vatican Encyclical EPUB Generator & Conformance Suite
 
-A premium, native Go pipeline designed to parse, typeset, and compile server-side rendered (SSR) documents into publisher-grade, premium EPUB 3 and KEPUB digital books. 
+A premium, native Go pipeline designed to convert HTML/web page content into publisher-grade, premium EPUB 3 and KEPUB digital books.
 
-This pipeline was developed to compile Pope Leo XIV's encyclical *Magnifica Humanitas* (on safeguarding the human person in the era of Artificial Intelligence) into a high-fidelity digital book with complete bidirectional footnote integrity, clean classical typography, and a custom Vatican-themed design system.
+This pipeline was developed to compile Pope Leo XIV's encyclical *Magnifica Humanitas* (on safeguarding the human person in the era of Artificial Intelligence) into a high-fidelity digital book. It demonstrates how to parse a server-side rendered (SSR) web page, extract content and footnotes, and compile it with complete bidirectional footnote integrity, clean classical typography, and a custom Vatican-themed design system.
+
+While this application is currently configured for this specific papal encyclical, the underlying architecture and Go pipeline are easily generalizable and can be modified to convert any web page, SSR HTML document, or article series into standard-compliant e-books.
+
+---
+
+## 🌟 Core Highlights & Benefits
+
+This project serves as a reference implementation for advanced HTML-to-EPUB conversion, highlighting several premium benefits:
+
+- **Web-to-EPUB Conversion & Segmentation:** Automatically cleanses web content, strips out heavy boilerplate website menus, sidebars, and navigation, and programmatically segments long articles into logical EPUB spine files (chapters) for quick e-reader rendering.
+- **Robust Footnote Extraction & Relinking:** Highlighting a premier bidirectional footnote extraction engine. It takes unstructured footnote links and reconstructs them into flawless, clickable, standard-conforming EPUB 3 pop-over footnotes so readers can view notes in overlay windows without losing their reading spot.
+- **Custom Vector Cover & Emblem Integration:** Automatically compiles and inserts a custom-designed, scalable vector SVG cover page (`cover.svg`) and embeds official insignia image resources (`logo-vatican.png`) inside a beautifully formatted Title Page.
+- **Advanced Vatican Design System:** Implements an elegant editorial aesthetic utilizing Vatican Crimson (`#800020`) and Warm Gold (`#D4AF37`) accent colors, classical serif typography (Palatino, Georgia), drop caps, and Maltese cross dividers (`✠` / `&#10016;`).
 
 ---
 

@@ -1,6 +1,9 @@
 # Sources and external submodules/clones
 /sources/
 
+# Local/scratch roadmap tracker
+/TODO.md
+
 # Generated EPUB and KEPUB documents in output/
 /output/
 
