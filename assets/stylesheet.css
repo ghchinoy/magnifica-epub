@@ -1,0 +1,220 @@
+/* Custom CSS stylesheet for 'Magnifica Humanitas' EPUB */
+
+@page {
+    margin: 5%;
+}
+
+body {
+    font-family: "Palatino", "Palatino Linotype", "Georgia", "Garamond", "Times New Roman", serif;
+    color: #2C2C2C;
+    background-color: #FDFBF7;
+    line-height: 1.6;
+    text-align: justify;
+    margin: 0;
+    padding: 0;
+}
+
+/* Base Headings */
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Georgia", "Times New Roman", serif;
+    color: #800020; /* Vatican Crimson */
+    font-weight: bold;
+    text-align: center;
+    page-break-after: avoid;
+    letter-spacing: 0.05em;
+}
+
+h1 {
+    font-size: 1.8em;
+    margin-top: 1.5em;
+    margin-bottom: 0.8em;
+    text-transform: uppercase;
+    border-bottom: 2px solid #D4AF37; /* Muted Gold */
+    padding-bottom: 0.3em;
+}
+
+h2 {
+    font-size: 1.4em;
+    color: #D4AF37; /* Muted Gold */
+    margin-top: 1.8em;
+    margin-bottom: 0.8em;
+    text-transform: none;
+}
+
+h3 {
+    font-size: 1.15em;
+    color: #800020;
+    margin-top: 1.5em;
+    margin-bottom: 0.5em;
+    font-style: italic;
+    text-align: left;
+}
+
+/* Paragraph styling */
+p {
+    margin-top: 0;
+    margin-bottom: 1em;
+    text-indent: 1.5em;
+}
+
+p.first-p {
+    text-indent: 0; /* No indent for first paragraph in chapter */
+}
+
+/* Drop Caps for Chapter Beginnings */
+.drop-cap {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 3.5em;
+    float: left;
+    line-height: 0.85;
+    margin-top: 0.05em;
+    margin-right: 0.08em;
+    margin-bottom: -0.05em;
+    color: #800020; /* Vatican Crimson */
+    font-weight: bold;
+}
+
+/* Numbered Paragraph System */
+.paragraph-num {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-weight: bold;
+    color: #800020; /* Vatican Crimson */
+    margin-right: 0.4em;
+    font-size: 1.05em;
+    display: inline;
+}
+
+/* Blockquotes for papal and biblical citations */
+blockquote {
+    font-style: italic;
+    font-size: 0.95em;
+    color: #4A4A4A;
+    background-color: #F8F5EE;
+    border-left: 3px solid #800020;
+    margin: 1.5em 1em;
+    padding: 0.8em 1.2em;
+    text-align: justify;
+    page-break-inside: avoid;
+}
+
+blockquote p {
+    text-indent: 0;
+    margin: 0;
+}
+
+blockquote p + p {
+    margin-top: 0.8em;
+}
+
+/* Elegant Section Dividers */
+.section-divider {
+    text-align: center;
+    margin: 2.2em 0;
+    color: #D4AF37;
+    font-size: 1.3em;
+    letter-spacing: 0.2em;
+    page-break-inside: avoid;
+}
+
+/* Footnote formatting in body */
+.footnote-link {
+    font-family: "Georgia", serif;
+    font-size: 0.75em;
+    font-weight: bold;
+    color: #800020;
+    text-decoration: none;
+    vertical-align: super;
+    line-height: 0;
+    padding: 0 0.15em;
+}
+
+.footnote-link:hover {
+    color: #D4AF37;
+    text-decoration: underline;
+}
+
+/* Footnote definitions page styling */
+.footnote-item {
+    font-size: 0.9em;
+    line-height: 1.5;
+    color: #3C3C3C;
+    margin-bottom: 1.2em;
+    text-indent: 0;
+    padding-left: 2em;
+    text-align: left;
+}
+
+.footnote-back {
+    font-family: "Georgia", serif;
+    font-weight: bold;
+    color: #800020;
+    text-decoration: none;
+    margin-left: -2em;
+    display: inline-block;
+    width: 2em;
+}
+
+.footnote-back:hover {
+    color: #D4AF37;
+}
+
+/* Cover & Title Page elements */
+.cover-container {
+    text-align: center;
+    page-break-inside: avoid;
+    margin: 0;
+    padding: 0;
+}
+
+.cover-image {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+}
+
+.title-page {
+    text-align: center;
+    padding: 2em 1em;
+    background-color: #FDFBF7;
+    min-height: 100%;
+}
+
+.title-logo {
+    width: 150px;
+    height: auto;
+    margin: 1.5em auto;
+}
+
+.title-pope {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #D4AF37;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 1.5em;
+}
+
+.title-main {
+    font-size: 2.2em;
+    color: #800020;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 0.5em;
+}
+
+.title-sub {
+    font-size: 1em;
+    font-style: italic;
+    color: #4A4A4A;
+    line-height: 1.4;
+    margin: 1.5em auto;
+    max-width: 80%;
+}
+
+.title-date {
+    font-size: 0.9em;
+    color: #D4AF37;
+    letter-spacing: 0.1em;
+    margin-top: 3em;
+    font-weight: bold;
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="100%" height="100%">
+  <!-- Background: Vatican Crimson -->
+  <rect width="600" height="900" fill="#800020"/>
+  
+  <!-- Elegant Gold Borders -->
+  <rect x="25" y="25" width="550" height="850" fill="none" stroke="#D4AF37" stroke-width="4"/>
+  <rect x="32" y="32" width="536" height="836" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+  
+  <!-- Vatican Logo -->
+  <image href="logo-vatican.png" x="195" y="110" width="210" height="240" />
+
+  <!-- Typography: Muted Gold and Cream -->
+  <!-- Pope Name -->
+  <text x="300" y="440" font-family="'Georgia', 'Times New Roman', serif" font-size="22" font-weight="bold" fill="#D4AF37" text-anchor="middle" letter-spacing="4">P O P E   L E O   X I V</text>
+  
+  <!-- Encyclical Title -->
+  <text x="300" y="515" font-family="'Georgia', 'Times New Roman', serif" font-size="34" font-weight="bold" fill="#FDFBF7" text-anchor="middle" letter-spacing="1">MAGNIFICA HUMANITAS</text>
+  
+  <!-- Decorative separator -->
+  <line x1="180" y1="565" x2="420" y2="565" stroke="#D4AF37" stroke-width="2"/>
+  <polygon points="300,560 305,565 300,570 295,565" fill="#D4AF37"/>
+  
+  <!-- Subtitle -->
+  <text x="300" y="615" font-family="'Georgia', serif" font-size="14" fill="#FDFBF7" text-anchor="middle" font-style="italic" letter-spacing="0.5">ENCYCLICAL LETTER</text>
+  <text x="300" y="645" font-family="'Georgia', serif" font-size="15" fill="#D4AF37" text-anchor="middle" font-weight="bold" letter-spacing="1">ON SAFEGUARDING THE HUMAN PERSON</text>
+  <text x="300" y="675" font-family="'Georgia', serif" font-size="15" fill="#D4AF37" text-anchor="middle" font-weight="bold" letter-spacing="1">IN THE TIME OF ARTIFICIAL INTELLIGENCE</text>
+  
+  <!-- Sign-off and Date -->
+  <text x="300" y="795" font-family="'Georgia', serif" font-size="13" fill="#FDFBF7" text-anchor="middle" font-style="italic" letter-spacing="0.5">Libreria Editrice Vaticana</text>
+  <text x="300" y="820" font-family="'Georgia', serif" font-size="12" fill="#D4AF37" text-anchor="middle" letter-spacing="2">15 MAY 2026</text>
+</svg>

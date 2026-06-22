@@ -1,0 +1,18 @@
+# Sources and external submodules/clones
+/sources/
+
+# Generated EPUB and KEPUB documents in output/
+/output/
+
+# Generated evaluation reports inside evals/
+/evals/*_report.md
+/evals/evaluation_report.md
+
+# Compiled Go binaries
+/build
+/evaluate
+
+# OS and IDE files
+.DS_Store
+.idea/
+.vscode/
